@@ -1,0 +1,356 @@
+/* ================= RESET ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* whole page base */
+body{
+    background:#050816;
+    color:white;
+    font-family:'Open Sans', sans-serif;
+}
+
+/* all sections full width */
+section{
+    padding:100px 0;
+}
+
+/* content alignment inside sections */
+.about,
+.education,
+.skills,
+.projects,
+.contact,
+.hero{
+    padding-left:10%;
+    padding-right:10%;
+}
+
+/* all headings */
+section h2{
+    font-family:'magilio', sans-serif;
+    font-size:40px;
+    text-align:center;
+    margin-bottom:40px;
+    color:#00eaff;
+}
+
+
+/* ================= NAVBAR ================= */
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:25px 7%;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    z-index:1000;
+}
+
+.logo{
+    color:#00eaff;
+    font-family:'magilio', sans-serif;
+    font-size:32px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:18px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-family:'Magilio', serif;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#8b5cf6;
+}
+
+
+/* ================= HERO ================= */
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:linear-gradient(135deg,#050816,#09122f);
+}
+
+.hero-center{
+    max-width:900px;
+}
+
+.small-text{
+    color:#00eaff;
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.student-name{
+    font-family:'Montserrat', sans-serif;
+    font-size:55px;
+    color:white;
+    margin-bottom:20px;
+}
+
+.hero h3{
+    color:#8b5cf6;
+    font-family:'Montserrat', sans-serif;
+    font-size:20px;
+    font-weight:300;
+    margin-bottom:20px;
+}
+
+.hero-description{
+    font-size:22px;
+    line-height:1.5;
+    max-width:700px;
+    margin:auto;
+}
+
+
+/* ================= BUTTON ================= */
+.btn{
+    display:block;
+    width:fit-content;
+    margin:20px auto 5px auto;
+    padding:15px 30px;
+
+    background:linear-gradient(45deg,#00eaff,#8b5cf6);
+
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+
+    font-family:'Magilio', serif;
+    font-size:22px;
+
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+
+/* ================= SOCIAL ICONS ================= */
+.social-icons{
+    margin-top:0;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.social-icons a{
+    color:white;
+    font-size:35px;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    color:#00eaff;
+    transform:scale(1.2);
+}
+
+
+/* ================= ABOUT ================= */
+.about{
+    text-align:center;
+    line-height:1.2;
+    font-size: 22px;
+    background:linear-gradient(135deg,#17014f8b,#00022fd8);
+}
+
+
+/* ================= EDUCATION ================= */
+.education{
+    background:linear-gradient(135deg,#17024bb3,#1d0243ee);
+}
+
+.timeline{
+    position:relative;
+    max-width:800px;
+    margin:auto;
+    padding:20px 0;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:30px;
+    top:0;
+    width:4px;
+    height:100%;
+    background:#00eaff;
+    box-shadow:0 0 15px #00eaff;
+}
+
+.timeline-item{
+    position:relative;
+    margin-bottom:50px;
+    padding-left:80px;
+}
+
+.timeline-dot{
+    position:absolute;
+    left:18px;
+    top:10px;
+    width:25px;
+    height:25px;
+    background:#8b5cf6;
+    border-radius:50%;
+    border:4px solid white;
+    box-shadow:0 0 20px #8b5cf6;
+}
+
+.timeline-content{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.timeline-content:hover{
+    transform:translateX(10px);
+}
+
+.timeline-content h3{
+    color:#00eaff;
+    margin-bottom:10px;
+}
+
+.timeline-year{
+    position:absolute;
+    right:-120px;
+    top:20px;
+    color:#8b5cf6;
+    font-family:'Magilio', serif;
+    font-size:22px;
+}
+
+
+/* ================= SKILLS ================= */
+.skills{
+    background:linear-gradient(135deg,#1316549b,#0f2162a2);
+}
+
+.skill-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+}
+
+.skill-card{
+    padding:40px;
+    text-align:center;
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:scale(1.05);
+    color:#00eaff;
+}
+
+
+/* ================= PROJECTS ================= */
+.projects{
+    background:linear-gradient(135deg,#131654aa,#0f4262be);
+}
+
+.project-container{
+    display: list;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    padding:40px;
+    text-align:center;
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+
+/* ================= CONTACT ================= */
+.contact{
+    text-align:center;
+    background:linear-gradient(135deg,#011b24,#016583);
+}
+
+
+/* ================= FOOTER ================= */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#050816;
+}
+
+
+/* ================= MOBILE ================= */
+@media(max-width:768px){
+
+    .student-name{
+        font-size:40px;
+    }
+
+    .hero h3{
+        font-size:32px;
+    }
+
+    .hero-description{
+        font-size:18px;
+    }
+
+    .nav-links{
+        gap:10px;
+    }
+
+    .nav-links a{
+        font-size:13px;
+    }
+
+    .logo{
+        font-size:25px;
+    }
+
+    .timeline-year{
+        position:static;
+        margin-top:10px;
+        margin-left:80px;
+        font-size:18px;
+    }
+}
